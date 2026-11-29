@@ -1,11 +1,13 @@
+
 <h1 align="center">Hi 👋, I'm Shivansh Singh</h1>
 <h3 align="center">🚀 Backend Developer | CSE Grad'23 | Spring Boot | React | DSA</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=37F7D5&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!;Full+Stack+Developer;Spring+Boot+%7C+React+%7C+DSA;Learning+System+Design" alt="Welcome to my GitHub! Full Stack Developer Spring Boot | React | DSA Learning System Design" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&pause=1000&color=37F7D5&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!;Full+Stack+Developer;Spring+Boot+%7C+React+%7C+DSA;Learning+System+Design" alt="Welcome to my GitHub! Full Stack Developer Spring Boot | React | DSA Learning System Design" />
 </p>
 
 💡 About Me
+
 🌱 I’m currently enhancing my skills in Spring Boot Microservices and System Design.
 
 🧠 Deeply interested in Data Structures & Algorithms (DSA) and Java Backend Development.
@@ -21,6 +23,7 @@
 🎲 Fun fact: I enjoy solving complex logical and mathematical puzzles!
 
 🔗 Connect with Me
+
 <p align="left">
 <a href="https://linkedin.com/in/shivansh96v" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
@@ -34,13 +37,14 @@
 </p>
 
 💻 My Tech Stack
+
 I enjoy working with a variety of technologies across the full stack to build robust and user-friendly applications.
 
 <p align="center">
 <!-- Programming Languages -->
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="Chttps://www.google.com/search?q=%23" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 
 <!-- Front-End Frameworks & Libraries -->
@@ -67,19 +71,19 @@ I enjoy working with a variety of technologies across the full stack to build ro
 
 <!-- Tools & APIs -->
 
-<img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse" />
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/Unity-00599C?style=for-the-badge&logo=rest&logoColor=white" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 </p>
 
 ## 💻 Languages
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Havoac&layout=donut&theme=radical&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Havoac&layout=donut&theme=radical&hide_border=true&langs_count=8"
     alt="Top Languages"
   />
 </p>
