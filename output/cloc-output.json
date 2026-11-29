@@ -1,0 +1,134 @@
+{
+  "Unity-Prefab": {
+    "nFiles": 6,
+    "blank": 0,
+    "comment": 0,
+    "code": 10276
+  },
+  "Java": {
+    "nFiles": 189,
+    "blank": 1670,
+    "comment": 371,
+    "code": 5453
+  },
+  "MSBuild script": {
+    "nFiles": 3,
+    "blank": 0,
+    "comment": 24,
+    "code": 4360
+  },
+  "XSD": {
+    "nFiles": 37,
+    "blank": 0,
+    "comment": 0,
+    "code": 4148
+  },
+  "HLSL": {
+    "nFiles": 19,
+    "blank": 737,
+    "comment": 111,
+    "code": 2860
+  },
+  "C#": {
+    "nFiles": 30,
+    "blank": 669,
+    "comment": 402,
+    "code": 2653
+  },
+  "XMI": {
+    "nFiles": 1,
+    "blank": 0,
+    "comment": 0,
+    "code": 2607
+  },
+  "JavaScript": {
+    "nFiles": 47,
+    "blank": 307,
+    "comment": 108,
+    "code": 2453
+  },
+  "C++": {
+    "nFiles": 66,
+    "blank": 554,
+    "comment": 314,
+    "code": 1764
+  },
+  "JSX": {
+    "nFiles": 19,
+    "blank": 99,
+    "comment": 6,
+    "code": 1270
+  },
+  "Maven": {
+    "nFiles": 16,
+    "blank": 96,
+    "comment": 47,
+    "code": 907
+  },
+  "Python": {
+    "nFiles": 23,
+    "blank": 190,
+    "comment": 283,
+    "code": 708
+  },
+  "Bourne Shell": {
+    "nFiles": 3,
+    "blank": 84,
+    "comment": 148,
+    "code": 581
+  },
+  "JSP": {
+    "nFiles": 17,
+    "blank": 43,
+    "comment": 18,
+    "code": 465
+  },
+  "DOS Batch": {
+    "nFiles": 3,
+    "blank": 54,
+    "comment": 0,
+    "code": 433
+  },
+  "SQL": {
+    "nFiles": 9,
+    "blank": 51,
+    "comment": 39,
+    "code": 351
+  },
+  "INI": {
+    "nFiles": 29,
+    "blank": 11,
+    "comment": 0,
+    "code": 152
+  },
+  "Visualforce Component": {
+    "nFiles": 4,
+    "blank": 0,
+    "comment": 0,
+    "code": 38
+  },
+  "Mako": {
+    "nFiles": 1,
+    "blank": 7,
+    "comment": 0,
+    "code": 17
+  },
+  "UXML": {
+    "nFiles": 1,
+    "blank": 0,
+    "comment": 0,
+    "code": 7
+  },
+  "Titanium Style Sheet": {
+    "nFiles": 1,
+    "blank": 0,
+    "comment": 0,
+    "code": 1
+  },
+  "SUM": {
+    "blank": 4572,
+    "comment": 1871,
+    "code": 41504,
+    "nFiles": 524
+  }
+}

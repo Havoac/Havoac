@@ -113,4 +113,14 @@ I enjoy working with a variety of technologies across the full stack to build ro
 ## 💻 Code Statistics
 
 <!-- LANGUAGES BREAKDOWN START -->
+```
+[ LANGUAGES BREAKDOWN ]
+
+C#           --> 2,653 lines
+JavaScript   --> 2,453 lines
+JSX          --> 1,270 lines
+Others       --> 35,128 lines
+
+[ TOTAL LINES OF CODE: 41,504 ]
+```
 <!-- LANGUAGES BREAKDOWN END -->
