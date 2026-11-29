@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Use cloc language names. Highlighted languages get their own README row.
-      HIGHLIGHT_LANGS: "JavaScript,TypeScript,JSX,Vuejs Component,PHP,C#"
+      HIGHLIGHT_LANGS: "Java, JavaScript,TypeScript,JSX,Vuejs Component,C#"
       # These languages are excluded from the cloc total.
       IGNORE_LANGS: "JSON,HTML,CSS,SCSS,Sass,Markdown,SVG,XML,YAML,TOML,CSV,Text,Properties"
 
