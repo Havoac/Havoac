@@ -109,3 +109,8 @@ I enjoy working with a variety of technologies across the full stack to build ro
     alt="Havoac's GitHub Streak"
   />
 </p>
+
+## 💻 Code Statistics
+
+<!-- LANGUAGES BREAKDOWN START -->
+<!-- LANGUAGES BREAKDOWN END -->
