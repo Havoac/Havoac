@@ -83,10 +83,12 @@ I enjoy working with a variety of technologies across the full stack to build ro
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Havoac&layout=donut&theme=radical&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=Havoac&layout=donut&langs_count=8&theme=dark_github"
     alt="Top Languages"
   />
 </p>
+
+
 
 ## 🐍 Contribution Activity
 
